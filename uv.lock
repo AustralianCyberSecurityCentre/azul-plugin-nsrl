@@ -94,7 +94,7 @@ test-utils = [
 
 [[package]]
 name = "azul-nsrl-lookup-server"
-version = "14.0.10"
+version = "14.0.13"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "fastapi" },
@@ -108,7 +108,7 @@ dependencies = [
     { name = "uvicorn" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/322/7d0eb48e368a5/azul_nsrl_lookup_server-14.0.10-py3-none-any.whl", hash = "sha256:3227d0eb48e368a5c57c1c8ffc09a69219165a8fda52ae99bfd9073da5452dd1" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/e45/aa28e4556c53d/azul_nsrl_lookup_server-14.0.13-py3-none-any.whl", hash = "sha256:e45aa28e4556c53dd00b6980114d34238d9ca26a96b54a587a494e21dcb57f11" },
 ]
 
 [[package]]
