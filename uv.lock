@@ -65,7 +65,7 @@ wheels = [
 
 [[package]]
 name = "azul-bedrock"
-version = "14.0.40"
+version = "14.0.42"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "babel" },
@@ -83,7 +83,7 @@ dependencies = [
     { name = "yara-x" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/902/6d5376d528310/azul_bedrock-14.0.40-py3-none-any.whl", hash = "sha256:9026d5376d528310a11081b2d8b9acff4d505db641da109b412b02f523312cee" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/d31/acc947730cf1a/azul_bedrock-14.0.42-py3-none-any.whl", hash = "sha256:d31acc947730cf1a93792a57804000234dda7c7f1ee8cdf6ef28f131ff3a18de" },
 ]
 
 [package.optional-dependencies]
@@ -98,7 +98,7 @@ test-utils = [
 
 [[package]]
 name = "azul-nsrl-lookup-server"
-version = "14.0.20"
+version = "14.0.22"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 dependencies = [
     { name = "fastapi" },
@@ -112,7 +112,7 @@ dependencies = [
     { name = "uvicorn" },
 ]
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/741/7ea68ee708c1f/azul_nsrl_lookup_server-14.0.20-py3-none-any.whl", hash = "sha256:7417ea68ee708c1f4456d3fb42e02feb59fa2883fc17848f8c6364788f20d9cc" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/61f/57c04a58b39a8/azul_nsrl_lookup_server-14.0.22-py3-none-any.whl", hash = "sha256:61f57c04a58b39a8120bf89073ff3a7d4c0065d57af0f2cefd99baf8c855db38" },
 ]
 
 [[package]]
